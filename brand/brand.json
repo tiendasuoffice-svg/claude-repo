@@ -1,0 +1,24 @@
+{
+  "name": "SU OFFICE",
+  "colors": {
+    "primary": "#55C900",
+    "secondary": "#2E7D00",
+    "accent": "#D9A86C",
+    "background": "#111111",
+    "surface": "#FFFFFF"
+  },
+  "fonts": { "heading": "Oswald", "body": "Barlow" },
+  "customFonts": [],
+  "logoPath": "/uploads/su-office-logo.png",
+  "styleKeywords": [
+    "fondo negro #111111 con texto blanco",
+    "títulos en Oswald, MAYÚSCULAS, negrita 700-800, interlineado apretado",
+    "verde #55C900 para botones, subrayados y detalles",
+    "triángulo verde pequeño como ícono antes de etiquetas",
+    "etiquetas en Barlow Condensed mayúsculas con espaciado",
+    "fotos reales de muebles de oficina",
+    "fabricante argentino de muebles de oficina, tono directo"
+  ],
+  "createdAt": "",
+  "updatedAt": ""
+}

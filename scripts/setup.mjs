@@ -107,6 +107,18 @@ function seedDataFiles() {
     "style-presets.json": { presets: [] },
   };
 
+  // Company brand preset (committed in /brand) overrides the generic brand seed.
+  const brandPreset = path.join(ROOT, "brand", "brand.json");
+  if (fs.existsSync(brandPreset)) {
+    seeds["brand.json"] = JSON.parse(fs.readFileSync(brandPreset, "utf-8"));
+  }
+  const logoPreset = path.join(ROOT, "brand", "su-office-logo.png");
+  const logoTarget = path.join(uploadsDir, "su-office-logo.png");
+  if (fs.existsSync(logoPreset) && !fs.existsSync(logoTarget)) {
+    fs.copyFileSync(logoPreset, logoTarget);
+    log(`  Copied ${path.relative(ROOT, logoTarget)}`);
+  }
+
   for (const [name, contents] of Object.entries(seeds)) {
     const filePath = path.join(dataDir, name);
     if (!fs.existsSync(filePath)) {
